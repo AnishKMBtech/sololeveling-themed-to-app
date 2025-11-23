@@ -1,0 +1,7 @@
+{
+  "name": "The System - Daily Quest",
+  "description": "A Solo Leveling inspired gamified task manager. Complete daily quests to level up, gain stats, and become the S-Rank hunter of your own life.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
